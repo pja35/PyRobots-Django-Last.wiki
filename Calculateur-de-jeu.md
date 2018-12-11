@@ -1,4 +1,4 @@
-# Que ce passe t'il lorsque l'on clique sur Battle ?
+# Que ce passe-t-il lorsque l'on clique sur Battle ?
 Deux emplacements: _/WebPyRobot/backend/views.py_ et _/WebPyRobot/backend/game/*_
 
 ## La Vue
