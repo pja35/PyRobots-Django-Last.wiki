@@ -40,3 +40,4 @@ Ce projet a été créé en utilisant Python3, Django, Django channels, Material
 - correction des formulaires
 - mise en place d'une interface plus pratique
 - mise a jour des librairies
+- vidéo tutoriel du site et du jeu
