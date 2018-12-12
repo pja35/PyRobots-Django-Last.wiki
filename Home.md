@@ -62,7 +62,7 @@ WebPyrobot :
 # TODO
 - 
 - 
-#Thechnologie/logiciels utilisés:
+#Technologie/logiciels utilisés:
 - Python, HTML, CSS, JavaScript, JQuery, SQLite
 - Pip, Django, Pillow, CodeMirror, Materialize, ExCanvas
 - Trello, Balsamiq Mockup, StarUML
