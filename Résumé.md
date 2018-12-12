@@ -33,3 +33,10 @@ Ce projet a été créé en utilisant Python3, Django, Django channels, Material
 ---- init.sh : for lazy users who want to install the project on their machine.
 
 ---- run.sh : run the project for lazy users. After running this file, go to localhost:8000 and enjoy!
+
+### Ce que nous avons fait
+
+- refonte graphique du site
+- correction des formulaires
+- mise en place d'une interface plus pratique
+- mise a jour des librairies
