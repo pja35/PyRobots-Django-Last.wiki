@@ -41,3 +41,9 @@ Ce projet a été créé en utilisant Python3, Django, Django channels, Material
 - mise en place d'une interface plus pratique
 - mise a jour des librairies
 - vidéo tutoriel du site et du jeu
+
+### Prochains objectifs 
+- une liste d'amis
+- changer la barre de vie
+- pouvoir choisir son adversaire en entrainement
+- ajouter des obstacles sur le terrain
