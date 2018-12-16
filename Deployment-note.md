@@ -26,7 +26,7 @@ contactmaturepyrobot@gmail.com
 - asgi-redis==1.4.3
 - django-ckeditor==5.3.1
 - django-crontab==0.7.1
-
+- twisted
 ## Installation : 
 
 Afin de déployer ce logiciel, il vous suffit de lancer le fichier init.sh (uniquement au premier lancement) afin d'installer les librairies nécessaires. le lancement du serveur se fait via le fichier run.sh qui lancera le serveur sur votre serveur local sur le port 8000.
